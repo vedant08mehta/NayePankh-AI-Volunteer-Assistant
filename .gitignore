@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+
+faiss_index/
+data/
+
+.venv/
+venv/
+
+.streamlit/
